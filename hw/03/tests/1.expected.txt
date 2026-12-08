@@ -1,0 +1,13 @@
+How many students? 4
+1. Points: 87
+Grade: 9 *********
+2. Points: 120
+Points must be between 0 and 100.
+Points: 97
+Grade: 10 **********
+3. Points: 44
+Grade: 4 ****
+4. Points: 63
+Grade: 6 ******
+Passed: 3 of 4 (75.0 %)
+Best result: 97 points

@@ -1,0 +1,12 @@
+R: 300
+Value must be between 0 and 255.
+R: -1
+Value must be between 0 and 255.
+R: 0
+G: 0
+B: 0
+Color: #000000
+Inverted: #FFFFFF
+Gray: #000000 (0, 0, 0)
+R and B swapped: #000000
+Bits set: 0

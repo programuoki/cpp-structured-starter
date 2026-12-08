@@ -1,0 +1,7 @@
+Practical work (P): 10
+Tests (K): 9
+Exam (E): 9.5
+Minutes missed: 45
+Final grade: 9.55
+Rounded: 10
+Missed: 0 h 45 min

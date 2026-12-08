@@ -1,0 +1,27 @@
+How many students? 3
+Student 1 of 3
+Full name: Ona Petraite
+How many grades? 3
+1. Grade: 8
+2. Grade: 10
+3. Grade: 7
+Student 2 of 3
+Full name: Jonas Jonaitis
+How many grades? 2
+1. Grade: 6
+2. Grade: 7
+Student 3 of 3
+Full name: Agne Kazlauskaite
+How many grades? 2
+1. Grade: 9
+2. Grade: 9
+Students by name:
+Agne Kazlauskaite (A. K.), average 9.00: 9 9
+Jonas Jonaitis (J. J.), average 6.50: 6 7
+Ona Petraite (O. P.), average 8.33: 8 10 7
+Best average: Agne Kazlauskaite (9.00)
+Student to find (empty line to stop): Jonas Jonaitis
+Jonas Jonaitis (J. J.), average 6.50: 6 7
+Student to find (empty line to stop): Petras
+No such student.
+Student to find (empty line to stop): 

@@ -1,0 +1,11 @@
+How many numbers? 31
+There must be 1 to 30 numbers.
+How many numbers? 6
+1. Number: 9
+2. Number: 7
+3. Number: 3
+4. Number: 5
+5. Number: 1
+6. Number: 4
+Longest rising run: 3 5
+Length: 2, starts at place 3

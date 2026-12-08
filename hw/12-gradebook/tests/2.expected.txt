@@ -1,0 +1,23 @@
+Students loaded from gradebook.txt: 11
+How many new students? 101
+New students must be between 0 and 100.
+How many new students? 1
+Student 1 of 1
+Full name: Zita Zitiene
+How many grades? 1
+1. Grade: 10
+Students by name:
+Agne Kazlauskaite (A. K.), average 9.00: 9 9
+Bronius Brazinskas (B. B.), average 9.25: 10 8 9 10
+Darius Dargis (D. D.), average 9.50: 9 10
+Egle Eglaite (E. E.), average 6.00: 6
+Ieva Ivanauske (I. I.), average 7.50: 7 8
+Jonas Jonaitis (J. J.), average 6.50: 6 7
+Lina Linaite (L. L.), average 10.00: 10 10
+Marius Mazeika (M. M.), average 8.33: 8 8 9
+Ona Petraite (O. P.), average 8.33: 8 10 7
+Ruta Rimke (R. R.), average 9.00: 9
+Tomas Tomaitis (T. T.), average 6.00: 5 6 7
+Zita Zitiene (Z. Z.), average 10.00: 10
+Best average: Lina Linaite (10.00)
+Students saved to gradebook.txt: 12

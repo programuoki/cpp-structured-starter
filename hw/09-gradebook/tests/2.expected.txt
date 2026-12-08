@@ -1,0 +1,37 @@
+Full name: 
+A name must have letters and no digits.
+Full name: R2D2
+A name must have letters and no digits.
+Full name:    
+A name must have letters and no digits.
+Full name: Jonas Jonaitis
+How many grades? 0
+Number of grades must be between 1 and 30.
+How many grades? 31
+Number of grades must be between 1 and 30.
+How many grades? 4
+1. Grade: 11
+Grade must be between 1 and 10.
+Grade: 5
+2. Grade: 0
+Grade must be between 1 and 10.
+Grade: 6
+3. Grade: 5
+4. Grade: 7
+Student: Jonas Jonaitis (J. J.)
+Grades: 5 6 5 7
+Average: 5.75
+Highest: 7
+Lowest: 5
+Sorted: 5 5 6 7
+Distribution:
+ 5: **
+ 6: *
+ 7: *
+Grade to find (0 to stop): 5
+5 is at position 1.
+Grade to find (0 to stop): 7
+7 is at position 4.
+Grade to find (0 to stop): 8
+8 not found.
+Grade to find (0 to stop): 0

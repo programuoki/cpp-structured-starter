@@ -1,0 +1,23 @@
+How many grades? 5
+1. Grade: 8
+2. Grade: 10
+3. Grade: 7
+4. Grade: 9
+5. Grade: 10
+Grades: 8 10 7 9 10
+Average: 8.80
+Highest: 10
+Lowest: 7
+Sorted: 7 8 9 10 10
+Distribution:
+ 7: *
+ 8: *
+ 9: *
+10: **
+Grade to find (0 to stop): 9
+9 is at position 4.
+Grade to find (0 to stop): 6
+6 not found.
+Grade to find (0 to stop): 10
+10 is at position 2.
+Grade to find (0 to stop): 0

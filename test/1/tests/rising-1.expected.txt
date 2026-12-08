@@ -1,0 +1,11 @@
+How many numbers? 8
+1. Number: 5
+2. Number: 1
+3. Number: 3
+4. Number: 4
+5. Number: 2
+6. Number: 6
+7. Number: 7
+8. Number: 8
+Longest rising run: 2 6 7 8
+Length: 4, starts at place 5

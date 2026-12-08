@@ -1,0 +1,13 @@
+How many students? 1
+Student 1 of 1
+Full name: Jonas Jonaitis
+How many grades? 5
+1. Grade: 5
+2. Grade: 6
+3. Grade: 7
+4. Grade: 8
+5. Grade: 9
+Students by name:
+Jonas Jonaitis (J. J.), average 7.00: 5 6 7 8 9
+Best average: Jonas Jonaitis (7.00)
+Student to find (empty line to stop): 

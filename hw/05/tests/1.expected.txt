@@ -1,0 +1,4 @@
+Numerator: 84
+Denominator: 36
+84/36 = 7/3
+Mixed number: 2 1/3

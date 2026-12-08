@@ -1,0 +1,22 @@
+Whole number: abc
+Not valid: enter a whole number.
+Whole number: 12abc
+Not valid: enter a whole number.
+Whole number: 
+Not valid: enter a whole number.
+Whole number: 99999999999
+Not valid: enter a whole number.
+Whole number:  42 
+a = 42
+Whole number: -7
+b = -7
+Real number: 7,5
+Not valid: enter a number with a dot, e.g. 7.5.
+Real number: 1e999
+Not valid: enter a number with a dot, e.g. 7.5.
+Real number: 7.5
+x = 7.50
+A line: Ona Petraite
+line = "Ona Petraite"
+May be empty: 
+empty_line = ""

@@ -1,0 +1,9 @@
+Items: 6
+Milk: 2 x 1.29 = 2.58
+Bread: 1 x 0.99 = 0.99
+Coffee: 2 x 4.49 = 8.98
+Apples: 6 x 0.35 = 2.10
+Cheese: 1 x 3.80 = 3.80
+Tea: 3 x 1.50 = 4.50
+Total: 22.95
+Most expensive: Coffee (8.98)

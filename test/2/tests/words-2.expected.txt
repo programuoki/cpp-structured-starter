@@ -1,0 +1,4 @@
+Sentence:   ąžuolas   berželis 
+Words: 2
+Reversed: berželis ąžuolas
+Longest: berželis, letters: 8

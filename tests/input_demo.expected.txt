@@ -1,0 +1,22 @@
+How many? abc
+Not valid: enter a whole number.
+How many? 
+Not valid: enter a whole number.
+How many? 12x
+Not valid: enter a whole number.
+How many? 99999999999
+Not valid: enter a whole number.
+How many?   42  
+count=42
+Negative? -7
+negative=-7
+Grade? 7,5
+Not valid: enter a number with a dot, e.g. 7.5.
+Grade? inf
+Not valid: enter a number with a dot, e.g. 7.5.
+Grade? 7.5
+grade=7.50
+Name? Ona Petraite
+name=[Ona Petraite]
+Empty? 
+empty=[]

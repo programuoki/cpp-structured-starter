@@ -1,0 +1,10 @@
+How many numbers? 6
+1. Number: 4
+2. Number: 8
+3. Number: 2
+4. Number: 7
+5. Number: 1
+6. Number: 9
+Reversed: 9 1 7 2 8 4
+Even: 3
+Largest jump: 8

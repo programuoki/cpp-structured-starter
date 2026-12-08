@@ -1,0 +1,9 @@
+How many numbers? 25
+There must be 1 to 20 numbers.
+How many numbers? 0
+There must be 1 to 20 numbers.
+How many numbers? 1
+1. Number: -7
+Reversed: -7
+Even: 0
+Largest jump: 0

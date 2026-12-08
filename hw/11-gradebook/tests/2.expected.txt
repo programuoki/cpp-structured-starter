@@ -1,0 +1,17 @@
+Students loaded from gradebook.txt: 2
+How many new students? -1
+New students must be between 0 and 8.
+How many new students? 9
+New students must be between 0 and 8.
+How many new students? 1
+Student 1 of 1
+Full name: Agne Kazlauskaite
+How many grades? 2
+1. Grade: 9
+2. Grade: 9
+Students by name:
+Agne Kazlauskaite (A. K.), average 9.00: 9 9
+Jonas Jonaitis (J. J.), average 6.50: 6 7
+Ona Petraite (O. P.), average 8.33: 8 10 7
+Best average: Agne Kazlauskaite (9.00)
+Students saved to gradebook.txt: 3

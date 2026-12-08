@@ -1,0 +1,62 @@
+# After every push: builds everything with AddressSanitizer + UBSan and
+# runs the tests. When something fails, open the "Tests" step: it says which
+# test failed, which line differs and what the sanitizer reported.
+# A homework is handed in with a git tag (hw01 ... hw12): the run for the
+# tag is green only when all of that homework's tests pass.
+name: CI
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Configure (ASan + UBSan)
+        run: cmake --preset ci
+
+      # -k: builds everything it can, even if one program does not compile.
+      - name: Build
+        id: build
+        continue-on-error: true
+        run: cmake --build --preset ci
+
+      # Homework you haven't done yet fails its tests, which is normal, so
+      # this step doesn't turn red. Which test failed and why is in the log.
+      - name: Tests
+        run: |
+          if ! ctest --preset ci; then
+            echo
+            echo "Some tests don't pass yet - normal while not all homework is done. The points are in the \"Points\" step."
+          fi
+
+      # Points for each homework: a table in the run's Summary, e.g.
+      # "HW 1 (Receipt): 10/10 ✓". For a hand-in tag it also says whether that
+      # homework is handed in.
+      - name: Points
+        id: points
+        run: bash .github/points.sh
+
+      # Red when the code does not compile, or when this run is for a hand-in
+      # tag (hw01 ... hw12) and not all of that homework's tests pass. Other
+      # homework you haven't done yet doesn't turn CI red: see the points.
+      - name: Result
+        if: steps.build.outcome == 'failure' || steps.points.outputs.tag == 'failed'
+        env:
+          BUILD: ${{ steps.build.outcome }}
+          TAG: ${{ steps.points.outputs.tag }}
+        run: |
+          if [ "$BUILD" = "failure" ]; then
+            echo "::error::The code does not compile: open the Build step."
+          fi
+          if [ "$TAG" = "failed" ]; then
+            echo "::error::$GITHUB_REF_NAME is not handed in: not all of its tests pass (the Summary says which). Fix it, push, then move the tag: git tag -f $GITHUB_REF_NAME and git push -f origin $GITHUB_REF_NAME"
+          fi
+          exit 1

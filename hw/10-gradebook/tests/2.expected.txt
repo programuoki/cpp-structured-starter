@@ -1,0 +1,35 @@
+How many students? 0
+Number of students must be between 1 and 10.
+How many students? 11
+Number of students must be between 1 and 10.
+How many students? 2
+Student 1 of 2
+Full name: 
+A name must have letters and no digits.
+Full name: Ona 2
+A name must have letters and no digits.
+Full name: Ona Petraite
+How many grades? 0
+Number of grades must be between 1 and 30.
+How many grades? 31
+Number of grades must be between 1 and 30.
+How many grades? 2
+1. Grade: 11
+Grade must be between 1 and 10.
+Grade: 0
+Grade must be between 1 and 10.
+Grade: 10
+2. Grade: 9
+Student 2 of 2
+Full name: Zydrune Azuolaite
+How many grades? 1
+1. Grade: 10
+Students by name:
+Ona Petraite (O. P.), average 9.50: 10 9
+Zydrune Azuolaite (Z. A.), average 10.00: 10
+Best average: Zydrune Azuolaite (10.00)
+Student to find (empty line to stop): Ona
+No such student.
+Student to find (empty line to stop): Ona Petraite
+Ona Petraite (O. P.), average 9.50: 10 9
+Student to find (empty line to stop): 

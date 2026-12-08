@@ -1,0 +1,8 @@
+R: 18
+G: 52
+B: 86
+Color: #123456
+Inverted: #EDCBA9
+Gray: #343434 (52, 52, 52)
+R and B swapped: #563412
+Bits set: 9

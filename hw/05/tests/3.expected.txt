@@ -1,0 +1,3 @@
+Numerator: 48
+Denominator: 12
+48/12 = 4

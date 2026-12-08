@@ -1,0 +1,4 @@
+Sentence: Šiandien lyja, bet rytoj bus saulėta
+Words: 6
+Reversed: saulėta bus rytoj bet lyja, Šiandien
+Longest: Šiandien, letters: 8

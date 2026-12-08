@@ -1,0 +1,7 @@
+Numerator: -5
+Numerator must not be negative.
+Numerator: 5
+Denominator: 0
+Denominator must be positive.
+Denominator: 9
+5/9 = 5/9

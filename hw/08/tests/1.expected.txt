@@ -1,0 +1,8 @@
+R: 255
+G: 128
+B: 0
+Color: #FF8000
+Inverted: #007FFF
+Gray: #7F7F7F (127, 127, 127)
+R and B swapped: #0080FF
+Bits set: 9

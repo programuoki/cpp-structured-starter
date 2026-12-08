@@ -1,0 +1,3 @@
+# Text files are stored with \n. The tests compare without \r, but this is
+# cleaner.
+* text=auto eol=lf

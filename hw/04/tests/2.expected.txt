@@ -1,0 +1,8 @@
+How many grades? 4
+Grade: 10
+Grade: 9
+Grade: 5
+Grade: 7
+Average: 7.75
+Lowest: 5
+Scholarship: no

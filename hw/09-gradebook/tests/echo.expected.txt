@@ -1,0 +1,4 @@
+Line: Good morning
+Got: Good morning
+Number: 42
+Got: 42

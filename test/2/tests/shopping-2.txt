@@ -1,0 +1,4 @@
+Milk 2 1.29
+Bread 1 0.99
+Coffee 2 4,49
+Apples 6 0.35

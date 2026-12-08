@@ -1,0 +1,18 @@
+No gradebook.txt yet: starting an empty gradebook.
+How many new students? 2
+Student 1 of 2
+Full name: Ona Petraite
+How many grades? 3
+1. Grade: 8
+2. Grade: 10
+3. Grade: 7
+Student 2 of 2
+Full name: Jonas Jonaitis
+How many grades? 2
+1. Grade: 6
+2. Grade: 7
+Students by name:
+Jonas Jonaitis (J. J.), average 6.50: 6 7
+Ona Petraite (O. P.), average 8.33: 8 10 7
+Best average: Ona Petraite (8.33)
+Students saved to gradebook.txt: 2

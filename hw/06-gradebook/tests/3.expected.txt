@@ -1,0 +1,12 @@
+How many grades? 1
+1. Grade: 10
+Grades: 10
+Average: 10.00
+Highest: 10
+Lowest: 10
+Sorted: 10
+Distribution:
+10: *
+Grade to find (0 to stop): 10
+10 is at position 1.
+Grade to find (0 to stop): 0

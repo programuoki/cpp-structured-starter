@@ -1,0 +1,2 @@
+Error: gradebook.txt, line 2: bad line format.
+The gradebook is unchanged.
